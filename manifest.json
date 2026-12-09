@@ -1,0 +1,27 @@
+{
+  "name": "دخل و خرج موکا",
+  "short_name": "دخل و خرج موکا",
+  "description": "اپ شخصی ثبت خرج و درآمد موکا با دسته‌بندی هوشمند، گزارش و بکاپ",
+  "start_url": "./index.html",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#EDF3F9",
+  "theme_color": "#0B4258",
+  "lang": "fa",
+  "dir": "rtl",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
